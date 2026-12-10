@@ -91,6 +91,22 @@ Production-grade sandbox runtime for AI agents.
 
 ---
 
+### [Tuist Sandboxes](https://tuist.dev/en/docs/guides/features/sandboxes)
+[Docs](https://tuist.dev/en/docs/guides/features/sandboxes) | [GitHub](https://github.com/tuist/tuist)
+
+Linux and macOS virtual machines for coding agents. macOS sandboxes run on Apple silicon with Xcode and the iOS simulators, so agents can build, test and run iOS and Mac apps.
+
+- **Isolation:** Each sandbox is its own virtual machine; sandboxes don't share a file system, memory or processes
+- **Key features:** Linux and macOS sandboxes with a choice of Xcode version, Simulator screenshots, Macs that boot with a repository already cloned and built, a build cache shared with CI, integrations with Amp, Claude Managed Agents and Claude Code, Vercel AI SDK and Mastra
+- **Stateful:** Yes, sandboxes pause when idle and resume with their files, build products and installed tools
+- **GPU:** Not specified
+- **BYOC / Self-host:** Not specified
+- **SDKs:** TypeScript (`@tuist/ai-sdk-sandbox`, `@tuist/mastra-sandbox`), CLI, REST API, MCP server
+- **License:** MIT, with the server under MPL 2.0
+- **Pricing:** Usage-based, see [Pricing](https://tuist.dev/en/docs/guides/features/sandboxes#pricing)
+
+---
+
 ## Closed Source
 
 ### [Blaxel](https://blaxel.ai)
